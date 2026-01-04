@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover KeralaKart: Your hyperlocal e-commerce app connecting customers with nearby stores for quick deliveries and pickups across Kerala.">
+    <meta name="keywords" content="hyperlocal e-commerce, Kerala shopping, local stores, home delivery, KeralaKart">
+    <title>KeralaKart - Hyperlocal Shopping Made Easy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        h1, h2, h3 {
+            font-weight: 600;
+        }
+        a {
+            text-decoration: none;
+            color: #28a745;
+        }
+        a:hover {
+            color: #218838;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #28a745;
+            color: white;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+        }
+        .btn:hover {
+            background-color: #218838;
+        }
+        .btn-secondary {
+            background-color: #007bff;
+        }
+        .btn-secondary:hover {
+            background-color: #0056b3;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #28a745;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        .features h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .feature-item {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .feature-item:hover {
+            transform: translateY(-5px);
+        }
+        .feature-item i {
+            font-size: 48px;
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        .how-it-works h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .step {
+            text-align: center;
+            max-width: 250px;
+            margin: 20px;
+        }
+        .step i {
+            font-size: 40px;
+            color: #28a745;
+            margin-bottom: 15px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .testimonial {
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #f8f9fa;
+        }
+
+        /* Pricing */
+        .pricing {
+            padding: 80px 0;
+            background-color: #f8f9fa;
+        }
+        .pricing h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .pricing-card {
+            text-align: center;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .pricing-card h3 {
+            font-size: 36px;
+            color: #28a745;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 80px 0;
+            background-color: #fff;
+        }
+        .contact h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        textarea {
+            height: 100px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            nav ul {
+                display: none; /* Simple mobile menu; expand if needed */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">KeralaKart</div>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to KeralaKart</h1>
+            <p>Connect with nearby local stores in Kerala for instant orders, home deliveries, and vehicle-friendly pickups. Starting in Ernakulam, expanding statewide.</p>
+            <a href="#" class="btn">Download App</a>
+            <a href="#" class="btn btn-secondary">Join as a Store</a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose KeralaKart?</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-store"></i>
+                    <h3>Digital Storefronts</h3>
+                    <p>Stores get a premium online presence with instant order notifications for just ₹599/week.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Fast Deliveries</h3>
+                    <p>Local delivery partners ensure quick, reliable service within small areas.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-users"></i>
+                    <h3>Customer-Centric</h3>
+                    <p>Order from home or pickup without entering shops—perfect for busy Keralites.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-ad"></i>
+                    <h3>Revenue Streams</h3>
+                    <p>Earn from ads, commissions, and premium listings to build a thriving ecosystem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <i class="fas fa-search"></i>
+                    <h3>1. Browse Nearby</h3>
+                    <p>Customers discover local stores via the app.</p>
+                </div>
+                <div class="step">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>2. Order Instantly</h3>
+                    <p>Place orders for delivery or pickup.</p>
+                </div>
+                <div class="step">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>3. Get It Fast</h3>
+                    <p>Delivery partners handle the rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Users Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"KeralaKart made shopping so easy! I got my groceries delivered in under an hour."</p>
+                    <cite>- Anjali, Ernakulam</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"As a store owner, the platform boosted my sales. Highly recommend!"</p>
+                    <cite>- Rajesh, Local Shop Owner</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Store Subscription</h2>
+            <div class="pricing-card">
+                <h3>₹599/week</h3>
+                <p>Includes digital storefront, order notifications, and customer access. Start building your online presence today!</p>
+                <a href="#" class="btn">Sign Up Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 KeralaKart. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            if (name && email && message) {
+                alert('Thank you for your message! We\'ll get back to you soon.');
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+    </script>
+</body>
+</html>
